@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/msmahfuz3140/msmahfuz3140/main/assets/profile-banner.svg" width="100%" alt="MD Mahfuzul Haque — Frontend and MERN Stack Developer from Bangladesh" />
+<img src="https://raw.githubusercontent.com/msmahfuz3140/msmahfuz3140/main/assets/profile-banner.svg" width="100%" alt="MD Mahfuzul Haque — Full Stack MERN Developer from Bangladesh" />
 
-<img src="https://raw.githubusercontent.com/msmahfuz3140/msmahfuz3140/main/assets/roles-typing.svg" width="82%" alt="Frontend Developer, React and Next.js Builder, MERN Stack Developer, UI-Focused Problem Solver" />
+<img src="https://raw.githubusercontent.com/msmahfuz3140/msmahfuz3140/main/assets/roles-typing.svg" width="82%" alt="Full Stack Developer, React and Next.js Builder, MERN Stack Developer, UI-Focused Problem Solver" />
 
 <br/>
 
@@ -19,13 +19,13 @@
 
 ## 👋 About Me
 
-I'm **MD Mahfuzul Haque**, a frontend-focused developer growing into full-stack engineering. I build responsive, thoughtful web experiences with **React, Next.js and modern JavaScript**, and I'm deepening my backend skills with the **MERN stack** — Node.js, Express and MongoDB.
+I'm **MD Mahfuzul Haque**, a **Full Stack Developer** building complete web products end to end — responsive interfaces with **React, Next.js and TypeScript**, backed by APIs and databases with the **MERN stack**: Node.js, Express and MongoDB.
 
 I care about interfaces that feel fast and clear, code that stays readable as a project grows, and learning in public by shipping real projects instead of only watching tutorials.
 
 ```js
 const mahfuz = {
-  role: "Frontend Developer → Full Stack Engineer",
+  role: "Full Stack Developer (MERN + Next.js)",
   basedIn: "Netrakona, Mymensingh, Bangladesh",
   stack: ["React", "Next.js", "TypeScript", "Node.js", "Express", "MongoDB"],
   currentlyLearning: ["System Design", "API Design", "SaaS Architecture"],
@@ -37,20 +37,20 @@ const mahfuz = {
 - 🌱 **Learning:** System design, backend logic, authentication and database design
 - 🧩 **Interested in:** SaaS products, dashboards, e-commerce and developer tools
 - ✍️ **Sharing:** I regularly write about advanced web development topics on Facebook and LinkedIn
-- 🎯 **Goal:** Grow into a professional Full Stack Engineer who ships products people actually use
+- 🎯 **Goal:** Keep shipping full-stack products people actually use, and grow deeper into system design
 
 ## 🛠️ What I Build
 
-| 🎨 Frontend Experiences | ⚙️ Full-Stack Foundations | 🚀 Product Thinking |
+| 🎨 Full-Stack Experiences | ⚙️ Backend & APIs | 🚀 Product Thinking |
 | --- | --- | --- |
-| Responsive, accessible interfaces with React, Next.js and Tailwind CSS | REST APIs and data models with Node.js, Express and MongoDB | Turning an idea into a working product with clean structure and real user flows |
+| End-to-end web apps — responsive React & Next.js interfaces connected to real APIs and databases | REST APIs and data models with Node.js, Express and MongoDB | Turning an idea into a working product with clean structure and real user flows |
 | Component-driven UI with reusable design patterns | Authentication, validation and secure data handling | Deploying, iterating and improving from real feedback |
 
 ## 🧰 Tech Stack
 
 <div align="center">
 
-**Frontend**
+**Full-Stack Development**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)

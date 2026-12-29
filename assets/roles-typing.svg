@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="66" viewBox="0 0 920 66" role="img" aria-label="Frontend Developer, React and Next.js builder, MERN stack developer, and UI-focused problem solver">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="66" viewBox="0 0 920 66" role="img" aria-label="Full Stack Developer, React and Next.js builder, MERN stack developer, and UI-focused problem solver">
   <defs>
     <linearGradient id="pill" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#081426"/>
@@ -14,7 +14,7 @@
   <rect x="2" y="2" width="916" height="62" rx="31" fill="url(#pill)" stroke="#38bdf8" stroke-opacity=".38"/>
   <text x="46" y="42" fill="#2dd4bf" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">&gt;_</text>
   <g fill="url(#text)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" text-anchor="middle">
-    <text x="475" y="42" opacity="0">Frontend Developer
+    <text x="475" y="42" opacity="0">Full Stack Developer
       <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.035;.215;.25;1" dur="12s" repeatCount="indefinite"/>
     </text>
     <text x="475" y="42" opacity="0">React &amp; Next.js Builder

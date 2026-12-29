@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
   <title id="title">MD Mahfuzul Haque</title>
-  <desc id="desc">Frontend and MERN stack developer from Bangladesh, building with React, Next.js, Node.js and MongoDB.</desc>
+  <desc id="desc">Full stack MERN developer from Bangladesh, building with React, Next.js, Node.js and MongoDB.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#050d1f">
@@ -83,7 +83,7 @@
     <rect x="82" y="168" height="5" rx="2.5" fill="url(#accent)">
       <animate attributeName="width" values="58;300;58" keyTimes="0;.55;1" dur="6s" repeatCount="indefinite"/>
     </rect>
-    <text x="82" y="216" fill="#dbeafe" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="600">Frontend Developer · MERN Stack · React &amp; Next.js</text>
+    <text x="82" y="216" fill="#dbeafe" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="600">Full Stack Developer · MERN · React &amp; Next.js</text>
     <text x="82" y="252" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16">Building clean interfaces and useful web products from Bangladesh.</text>
 
     <!-- status pill -->
