@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="title desc">
+  <title id="title">Let's build something useful</title>
+  <desc id="desc">Build, break, learn, repeat. Thanks for visiting the GitHub profile of MD Mahfuzul Haque.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07142b"/>
+      <stop offset="55%" stop-color="#0d2b4c"/>
+      <stop offset="100%" stop-color="#06332f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="190" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="190" fill="url(#bg)"/>
+    <circle cx="105" cy="175" r="110" fill="#2563eb" opacity=".18">
+      <animate attributeName="cy" values="175;145;175" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1110" cy="15" r="120" fill="#14b8a6" opacity=".17">
+      <animate attributeName="cy" values="15;48;15" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M0 150 C180 105 330 185 520 145 C720 102 880 180 1200 125 L1200 190 L0 190 Z" fill="url(#accent)" opacity=".16">
+      <animate attributeName="d" values="M0 150 C180 105 330 185 520 145 C720 102 880 180 1200 125 L1200 190 L0 190 Z;M0 132 C200 180 360 105 560 150 C760 195 920 112 1200 150 L1200 190 L0 190 Z;M0 150 C180 105 330 185 520 145 C720 102 880 180 1200 125 L1200 190 L0 190 Z" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <text x="600" y="78" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="34" font-weight="800">Let's build something useful.</text>
+    <text x="600" y="116" text-anchor="middle" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="3">BUILD · BREAK · LEARN · REPEAT</text>
+    <g fill="#bae6fd">
+      <circle cx="300" cy="52" r="2.4"><animate attributeName="opacity" values=".15;1;.15" dur="2.5s" repeatCount="indefinite"/></circle>
+      <circle cx="900" cy="58" r="2.2"><animate attributeName="opacity" values="1;.15;1" dur="3s" repeatCount="indefinite"/></circle>
+      <circle cx="985" cy="118" r="1.8"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></circle>
+      <circle cx="215" cy="112" r="1.8"><animate attributeName="opacity" values=".9;.15;.9" dur="3.4s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="188" rx="23" fill="none" stroke="#38bdf8" stroke-opacity=".28"/>
+</svg>

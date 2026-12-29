@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Technology focus</title>
+  <desc id="desc">React, Next.js, TypeScript, Tailwind CSS, Node.js, Express and MongoDB connected around a MERN and Next.js core.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070f22"/>
+      <stop offset="55%" stop-color="#0d2440"/>
+      <stop offset="100%" stop-color="#062e2b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="338" rx="23" fill="none" stroke="#38bdf8" stroke-opacity=".25"/>
+
+  <text x="600" y="48" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="4">MY TECHNOLOGY ORBIT</text>
+
+  <!-- connection lines with travelling dashes -->
+  <g stroke="url(#accent)" stroke-width="1.6" stroke-opacity=".5" stroke-dasharray="6 9">
+    <path d="M600 188 L250 112"><animate attributeName="stroke-dashoffset" values="0;-60" dur="3s" repeatCount="indefinite"/></path>
+    <path d="M600 188 L430 96"><animate attributeName="stroke-dashoffset" values="0;-60" dur="2.6s" repeatCount="indefinite"/></path>
+    <path d="M600 188 L770 96"><animate attributeName="stroke-dashoffset" values="0;-60" dur="3.2s" repeatCount="indefinite"/></path>
+    <path d="M600 188 L950 112"><animate attributeName="stroke-dashoffset" values="0;-60" dur="2.8s" repeatCount="indefinite"/></path>
+    <path d="M600 188 L330 278"><animate attributeName="stroke-dashoffset" values="0;-60" dur="3.4s" repeatCount="indefinite"/></path>
+    <path d="M600 188 L600 292"><animate attributeName="stroke-dashoffset" values="0;-60" dur="2.4s" repeatCount="indefinite"/></path>
+    <path d="M600 188 L870 278"><animate attributeName="stroke-dashoffset" values="0;-60" dur="3s" repeatCount="indefinite"/></path>
+  </g>
+
+  <!-- centre core -->
+  <g transform="translate(600 188)">
+    <circle r="76" fill="none" stroke="#67e8f9" stroke-opacity=".35" stroke-dasharray="5 10">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="58" fill="#0a1f3a" stroke="url(#accent)" stroke-width="2"/>
+    <text y="-8" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="800">MERN</text>
+    <text y="18" text-anchor="middle" fill="#7dd3fc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">+ NEXT.JS</text>
+    <circle r="58" fill="none" stroke="#2dd4bf" stroke-opacity=".7">
+      <animate attributeName="r" values="58;72" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values=".65;0" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- floating technology nodes -->
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="3.6s" repeatCount="indefinite"/>
+      <rect x="168" y="88" width="164" height="48" rx="24" fill="#0c2748" stroke="#38bdf8" stroke-opacity=".65"/>
+      <circle cx="198" cy="112" r="6" fill="#38bdf8" filter="url(#glow)"/>
+      <text x="262" y="118" fill="#e0f2fe">React</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 -6;0 4;0 -6" dur="4s" repeatCount="indefinite"/>
+      <rect x="342" y="72" width="176" height="48" rx="24" fill="#111c3f" stroke="#818cf8" stroke-opacity=".7"/>
+      <circle cx="374" cy="96" r="6" fill="#818cf8" filter="url(#glow)"/>
+      <text x="442" y="102" fill="#e0e7ff">Next.js</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="3.8s" repeatCount="indefinite"/>
+      <rect x="676" y="72" width="188" height="48" rx="24" fill="#0a2b3a" stroke="#2dd4bf" stroke-opacity=".65"/>
+      <circle cx="708" cy="96" r="6" fill="#2dd4bf" filter="url(#glow)"/>
+      <text x="782" y="102" fill="#ccfbf1">TypeScript</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 -7;0 3;0 -7" dur="4.2s" repeatCount="indefinite"/>
+      <rect x="852" y="88" width="196" height="48" rx="24" fill="#0c2748" stroke="#38bdf8" stroke-opacity=".65"/>
+      <circle cx="884" cy="112" r="6" fill="#38bdf8" filter="url(#glow)"/>
+      <text x="962" y="118" fill="#e0f2fe">Tailwind CSS</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 4;0 -6;0 4" dur="3.7s" repeatCount="indefinite"/>
+      <rect x="244" y="254" width="172" height="48" rx="24" fill="#0a2f28" stroke="#34d399" stroke-opacity=".65"/>
+      <circle cx="276" cy="278" r="6" fill="#34d399" filter="url(#glow)"/>
+      <text x="342" y="284" fill="#d1fae5">Node.js</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 -5;0 5;0 -5" dur="4.1s" repeatCount="indefinite"/>
+      <rect x="514" y="268" width="172" height="48" rx="24" fill="#111c3f" stroke="#818cf8" stroke-opacity=".7"/>
+      <circle cx="546" cy="292" r="6" fill="#818cf8" filter="url(#glow)"/>
+      <text x="612" y="298" fill="#e0e7ff">Express</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 3;0 -7;0 3" dur="3.9s" repeatCount="indefinite"/>
+      <rect x="784" y="254" width="172" height="48" rx="24" fill="#0a2f28" stroke="#34d399" stroke-opacity=".65"/>
+      <circle cx="816" cy="278" r="6" fill="#34d399" filter="url(#glow)"/>
+      <text x="882" y="284" fill="#d1fae5">MongoDB</text>
+    </g>
+  </g>
+</svg>
