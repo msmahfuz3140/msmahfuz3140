@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="title desc">
+  <title id="title">Nexora Agency</title>
+  <desc id="desc">Building client e-commerce stores, SaaS products and web apps at Nexora Agency.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0620"/><stop offset="55%" stop-color="#17103d"/><stop offset="100%" stop-color="#04241f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a78bfa"/><stop offset="55%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="230" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="230" fill="url(#bg)"/>
+    <circle cx="1080" cy="20" r="150" fill="#7c3aed" opacity=".22">
+      <animate attributeName="cy" values="20;58;20" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="90" cy="235" r="120" fill="#14b8a6" opacity=".16">
+      <animate attributeName="cx" values="90;150;90" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="-160" y="0" width="110" height="230" fill="#ffffff" opacity=".05" transform="skewX(-14)">
+      <animate attributeName="x" values="-220;1380" dur="7.5s" repeatCount="indefinite"/>
+    </rect>
+    <g transform="translate(1020 115)">
+      <circle r="72" fill="none" stroke="#a78bfa" stroke-opacity=".4" stroke-dasharray="5 10">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="50" fill="#120b2e" stroke="url(#accent)" stroke-width="2"/>
+      <text y="14" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="800">N</text>
+    </g>
+    <text x="70" y="66" fill="#c4b5fd" font-family="ui-monospace, Menlo, monospace" font-size="14" letter-spacing="4">CLIENT WORK · NEXORA AGENCY</text>
+    <text x="68" y="118" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="38" font-weight="800">Digital products that convert.</text>
+    <text x="70" y="156" fill="#cbd5e1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17">E-commerce stores · SaaS platforms · EdTech &amp; healthcare web apps</text>
+    <rect x="70" y="178" height="5" rx="2.5" fill="url(#accent)">
+      <animate attributeName="width" values="90;430;90" keyTimes="0;.55;1" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="1198" height="228" rx="23" fill="none" stroke="#a78bfa" stroke-opacity=".35"/>
+</svg>

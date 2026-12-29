@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">Development process</title>
+  <desc id="desc">Discover, design, build, test, deploy and support.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070f22"/><stop offset="100%" stop-color="#062e2b"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/><stop offset="55%" stop-color="#818cf8"/><stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="250" rx="24" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="248" rx="23" fill="none" stroke="#38bdf8" stroke-opacity=".25"/>
+  <text x="600" y="48" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, Menlo, monospace" font-size="14" letter-spacing="4">HOW I SHIP A PRODUCT</text>
+
+  <rect x="110" y="118" width="980" height="5" rx="2.5" fill="#ffffff" opacity=".12"/>
+  <rect x="110" y="118" height="5" rx="2.5" fill="url(#line)">
+    <animate attributeName="width" values="0;980;980;0" keyTimes="0;.72;.9;1" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <circle cy="120.5" r="9" fill="#5eead4" filter="url(#glow)">
+    <animate attributeName="cx" values="110;1090;1090;110" keyTimes="0;.72;.9;1" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <g text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <g><circle cx="110" cy="120" r="34" fill="#0c2748" stroke="#38bdf8"/><text x="110" y="130" font-size="24">🔍</text><text x="110" y="188" fill="#f8fafc" font-size="17" font-weight="800">Discover</text><text x="110" y="212" fill="#94a3b8" font-size="13">Problem &amp; goals</text></g>
+    <g><circle cx="306" cy="120" r="34" fill="#111c3f" stroke="#818cf8"/><text x="306" y="130" font-size="24">🎨</text><text x="306" y="188" fill="#f8fafc" font-size="17" font-weight="800">Design</text><text x="306" y="212" fill="#94a3b8" font-size="13">UX &amp; interface</text></g>
+    <g><circle cx="502" cy="120" r="34" fill="#0a2b3a" stroke="#2dd4bf"/><text x="502" y="130" font-size="24">💻</text><text x="502" y="188" fill="#f8fafc" font-size="17" font-weight="800">Build</text><text x="502" y="212" fill="#94a3b8" font-size="13">Clean, typed code</text></g>
+    <g><circle cx="698" cy="120" r="34" fill="#0c2748" stroke="#38bdf8"/><text x="698" y="130" font-size="24">🧪</text><text x="698" y="188" fill="#f8fafc" font-size="17" font-weight="800">Test</text><text x="698" y="212" fill="#94a3b8" font-size="13">Edge cases first</text></g>
+    <g><circle cx="894" cy="120" r="34" fill="#111c3f" stroke="#818cf8"/><text x="894" y="130" font-size="24">🚀</text><text x="894" y="188" fill="#f8fafc" font-size="17" font-weight="800">Deploy</text><text x="894" y="212" fill="#94a3b8" font-size="13">Fast &amp; monitored</text></g>
+    <g><circle cx="1090" cy="120" r="34" fill="#0a2f28" stroke="#34d399"/><text x="1090" y="130" font-size="24">🤝</text><text x="1090" y="188" fill="#f8fafc" font-size="17" font-weight="800">Support</text><text x="1090" y="212" fill="#94a3b8" font-size="13">Improve &amp; iterate</text></g>
+  </g>
+</svg>

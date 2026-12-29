@@ -84,23 +84,74 @@ const mahfuz = {
 
 <img src="https://raw.githubusercontent.com/msmahfuz3140/msmahfuz3140/main/assets/animated-divider.svg" width="100%" alt="" />
 
-## 🌟 Selected Projects
+## 🌟 Featured Projects
 
-| Project | What it is | Built with | Links |
-| --- | --- | --- | --- |
-| **📚 English Janala** | Interactive vocabulary learning app with search, dark mode, voice and API integration | HTML, Tailwind, DaisyUI, JavaScript, REST API | [Live](https://msmahfuz3140.github.io/English-Janala-Code/) · [Code](https://github.com/msmahfuz3140/English-Janala-Code) |
-| **🤝 Keen Keeper** | Modern UI/UX project with a clean, responsive layout | React, Tailwind, DaisyUI | [Live](https://keen-keeper-wine.vercel.app/) · [Code](https://github.com/msmahfuz3140/Keen_Keeper) |
-| **📖 Book Vibe** | Fully responsive React book discovery project | HTML, Tailwind CSS, DaisyUI, React | [Live](https://real-book-vibe.netlify.app/) · [Code](https://github.com/msmahfuz3140/Book-Vibe-Project) |
-| **🏏 BPL Dream 11** | Creative React team-building experience | HTML, Tailwind, React, DaisyUI | [Live](https://bpl-dream-11-webp.netlify.app/) · [Code](https://github.com/msmahfuz3140/BPL-Dream-11) |
-| **🧰 Digital Tools** | React digital tools showcase with a polished product UI | HTML, Tailwind, DaisyUI, React | [Live](https://as-6-digital-tools.netlify.app/) · [Code](https://github.com/msmahfuz3140/Assignment-6_DigitalTools) |
-| **🐛 GitHub Issue Tracker** | Responsive issue-tracking interface | HTML, CSS | [Live](https://github-issue-tracker-as-5.netlify.app/) · [Code](https://github.com/msmahfuz3140/As-05-Github-Issue-Tracker) |
+Real client stores and product platforms — not just practice projects. On larger screens they sit in a two-column animated grid; tap any card to see the work.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://online-agency-platform.vercel.app/portfolio"><img src="https://online-agency-platform.vercel.app/_next/image?url=%2Fimages%2Fprojects%2Foldrankbd.jpg&amp;w=3840&amp;q=75" width="100%" alt="OldRank BD e-commerce website" /></a>
+<img src="https://raw.githubusercontent.com/msmahfuz3140/msmahfuz3140/main/assets/projects/oldrank-card.svg" width="100%" alt="OldRank BD — luxury jewelry, fashion and lifestyle e-commerce storefront built with Next.js, TypeScript, Tailwind CSS and REST API" />
+
+<p align="center"><a href="https://online-agency-platform.vercel.app/portfolio"><b>▶ View Case Study</b></a></p>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://raw.githubusercontent.com/msmahfuz3140/msmahfuz3140/main/assets/projects/afnan-johad-preview.svg" width="100%" alt="Afnan Johad e-commerce website preview" />
+<img src="https://raw.githubusercontent.com/msmahfuz3140/msmahfuz3140/main/assets/projects/afnan-johad-card.svg" width="100%" alt="Afnan Johad — modern e-commerce store with product catalog, cart, checkout and order management" />
+
+<p align="center"><a href="https://online-agency-platform.vercel.app/portfolio"><b>▶ View Portfolio</b></a></p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://online-agency-platform.vercel.app/portfolio"><img src="https://online-agency-platform.vercel.app/_next/image?url=%2Fimages%2Fprojects%2Fcoaching-center.jpg&amp;w=3840&amp;q=75" width="100%" alt="Coaching Center LMS website" /></a>
+<img src="https://raw.githubusercontent.com/msmahfuz3140/msmahfuz3140/main/assets/projects/coaching-center-card.svg" width="100%" alt="Coaching Center — EdTech LMS with course catalog, enrollment, student analytics and role-based workspaces" />
+
+<p align="center"><a href="https://online-agency-platform.vercel.app/portfolio"><b>▶ View Case Study</b></a></p>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/msmahfuz3140/blood-donation-practice-project"><img src="https://online-agency-platform.vercel.app/_next/image?url=%2Fimages%2Fprojects%2Fblood-donation.png&amp;w=3840&amp;q=75" width="100%" alt="Blood Donation emergency donor network website" /></a>
+<img src="https://raw.githubusercontent.com/msmahfuz3140/msmahfuz3140/main/assets/projects/blood-donation-card.svg" width="100%" alt="Blood Donation — emergency donor matching and request system built with React, Node.js, Express and MongoDB" />
+
+<p align="center"><a href="https://github.com/msmahfuz3140/blood-donation-practice-project"><b>▶ View Code</b></a> · <a href="https://online-agency-platform.vercel.app/portfolio"><b>Case Study</b></a></p>
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
 [![Browse repositories](https://img.shields.io/badge/Browse%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/msmahfuz3140?tab=repositories)
-[![Contribution activity](https://img.shields.io/badge/Contribution%20Activity-2EA44F?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/msmahfuz3140?tab=overview)
+[![Full portfolio](https://img.shields.io/badge/Full%20Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://online-agency-platform.vercel.app/portfolio)
 
 </div>
+
+<img src="https://raw.githubusercontent.com/msmahfuz3140/msmahfuz3140/main/assets/animated-divider.svg" width="100%" alt="" />
+
+## 🏢 Client Work at Nexora Agency
+
+<a href="https://www.nxoraagency.com/"><img src="https://raw.githubusercontent.com/msmahfuz3140/msmahfuz3140/main/assets/nexora-spotlight.svg" width="100%" alt="Nexora Agency — digital products that convert: e-commerce stores, SaaS platforms, EdTech and healthcare web apps" /></a>
+
+Alongside my own projects, I build client products with **Nexora Agency** — e-commerce storefronts, SaaS platforms and business web apps for founders and growing brands, from first brief to launch and support.
+
+<div align="center">
+
+[![Nexora Agency](https://img.shields.io/badge/Nexora%20Agency-Visit%20Website-17103D?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.nxoraagency.com/)
+[![Agency portfolio](https://img.shields.io/badge/Agency%20Portfolio-See%20The%20Work-0D9488?style=for-the-badge&logo=vercel&logoColor=white)](https://online-agency-platform.vercel.app/portfolio)
+
+</div>
+
+## 🔄 How I Ship a Product
+
+<img src="https://raw.githubusercontent.com/msmahfuz3140/msmahfuz3140/main/assets/process-timeline.svg" width="100%" alt="Development process: Discover, Design, Build, Test, Deploy, Support" />
 
 ## 📈 Currently Exploring
 
@@ -114,7 +165,7 @@ const mahfuz = {
 
 - 💼 **LinkedIn:** [linkedin.com/in/msmahfuz3140](https://www.linkedin.com/in/msmahfuz3140)
 - 📧 **Email:** [mdmahfuzulhaque3140@gmail.com](mailto:mdmahfuzulhaque3140@gmail.com)
-- 🌐 **Portfolio:** Coming soon
+- 🌐 **Portfolio:** [online-agency-platform.vercel.app/portfolio](https://online-agency-platform.vercel.app/portfolio)
 - 📍 **Location:** Netrakona, Mymensingh, Bangladesh
 
 <div align="center">

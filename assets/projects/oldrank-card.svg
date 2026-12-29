@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" role="img" aria-labelledby="title desc">
+  <title id="title">OldRank BD</title>
+  <desc id="desc">Luxury jewelry, fashion &amp; lifestyle storefront. Mobile-first shopping, category browsing &amp; search. Instant cart, order management &amp; live tracking.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b1035"/>
+      <stop offset="100%" stop-color="#3b1454"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f5c451"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="600" height="320" rx="22"/></clipPath>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="600" height="320" fill="url(#bg)"/>
+    <circle cx="545" cy="18" r="120" fill="#f5c451" opacity=".14">
+      <animate attributeName="cy" values="18;48;18" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="28" cy="318" r="105" fill="#c084fc" opacity=".12">
+      <animate attributeName="cx" values="28;66;28" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="-150" y="0" width="90" height="320" fill="#ffffff" opacity=".05" transform="skewX(-14)">
+      <animate attributeName="x" values="-190;720" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+    <g fill="#f5c451">
+      <circle cx="505" cy="92" r="2.4"><animate attributeName="opacity" values=".15;1;.15" dur="2.4s" repeatCount="indefinite"/></circle>
+      <circle cx="455" cy="150" r="1.8"><animate attributeName="opacity" values="1;.15;1" dur="3s" repeatCount="indefinite"/></circle>
+      <circle cx="548" cy="205" r="2.1"><animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <circle cx="52" cy="54" r="25" fill="#ffffff" fill-opacity=".08" stroke="#f5c451" stroke-opacity=".65"/>
+    <text x="52" y="63" text-anchor="middle" font-size="22" fill="#f5c451">◆</text>
+
+    <rect x="392" y="34" width="172" height="34" rx="17" fill="#000000" fill-opacity=".28" stroke="#f5c451" stroke-opacity=".55"/>
+    <circle cx="414" cy="51" r="5" fill="#f5c451" filter="url(#glow)">
+      <animate attributeName="opacity" values=".35;1;.35" dur="1.7s" repeatCount="indefinite"/>
+    </circle>
+    <text x="428" y="56" fill="#f8fafc" font-family="ui-monospace, Menlo, monospace" font-size="12" letter-spacing="1.6">FEATURED</text>
+
+    <text x="94" y="49" fill="#f5c451" font-family="ui-monospace, Menlo, monospace" font-size="11.5" letter-spacing="1.8">E-COMMERCE · LIVE CLIENT STORE</text>
+    <text x="34" y="122" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="36" font-weight="800">OldRank BD</text>
+    <text x="34" y="152" fill="#e2e8f0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16.5">Luxury jewelry, fashion &amp; lifestyle storefront</text>
+
+    <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" fill="#cbd5e1">
+      <text x="34" y="192" fill="#f5c451" font-weight="800">✓</text>
+      <text x="58" y="192">Mobile-first shopping, category browsing &amp; search</text>
+      <text x="34" y="220" fill="#f5c451" font-weight="800">✓</text>
+      <text x="58" y="220">Instant cart, order management &amp; live tracking</text>
+    </g>
+
+    <rect x="34" y="244" width="532" height="1.5" fill="#ffffff" opacity=".14"/>
+    <text x="34" y="276" fill="#f5c451" font-family="ui-monospace, Menlo, monospace" font-size="13.5" font-weight="700">Next.js  ·  TypeScript  ·  Tailwind CSS  ·  REST API</text>
+
+    <rect x="0" y="313" height="7" fill="url(#accent)">
+      <animate attributeName="width" values="120;600;120" keyTimes="0;.55;1" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="598" height="318" rx="21" fill="none" stroke="#f5c451" stroke-opacity=".4"/>
+</svg>
