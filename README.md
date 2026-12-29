@@ -153,6 +153,18 @@ Alongside my own projects, I build client products with **Nexora Agency** — e-
 
 <img src="https://raw.githubusercontent.com/msmahfuz3140/msmahfuz3140/main/assets/process-timeline.svg" width="100%" alt="Development process: Discover, Design, Build, Test, Deploy, Support" />
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/msmahfuz3140/msmahfuz3140/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/msmahfuz3140/msmahfuz3140/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated snake eating my GitHub contributions" src="https://raw.githubusercontent.com/msmahfuz3140/msmahfuz3140/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+</div>
+
 ## 📈 Currently Exploring
 
 - 🏗️ **System design** — how real products scale beyond the first version
